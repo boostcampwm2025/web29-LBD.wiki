@@ -12,3 +12,4 @@
 # 📚 팀 회고
 
 # 📘 보고서
+- [기획 데모 PPT](https://drive.google.com/file/d/1z3bfDJv9m18K8o3jC42QHthKlkWoxvxw/view?usp=sharing)
