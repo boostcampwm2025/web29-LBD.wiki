@@ -7,7 +7,7 @@
 # ☑️ 프로젝트 히스토리
 
 - 릴리즈 노트
-- 1주차 회의록
+- [회의록](https://github.com/boostcampwm2025/web29-boostcamp/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 # 📚 팀 회고
 
