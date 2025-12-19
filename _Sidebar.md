@@ -13,4 +13,4 @@
 
 # 📘 보고서
 - [1주차 기획 데모 PPT](https://drive.google.com/file/d/1z3bfDJv9m18K8o3jC42QHthKlkWoxvxw/view?usp=sharing)
-- [2주차 프로토타입 데모 PPT](https://drive.google.com/file/d/1HZWBXIG0lfVT4z6JR4ar9GbL9rxS1Sup/view)
+- [2주차 프로토타입 데모 PPT](https://drive.google.com/file/d/1L-Q4C5KP9BE4utqSy2qmft2cXnQ0Py5H/view?usp=sharing)
