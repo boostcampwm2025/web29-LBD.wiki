@@ -12,4 +12,5 @@
 # 📚 팀 회고
 
 # 📘 보고서
-- [기획 데모 PPT](https://drive.google.com/file/d/1z3bfDJv9m18K8o3jC42QHthKlkWoxvxw/view?usp=sharing)
+- [1주차 기획 데모 PPT](https://drive.google.com/file/d/1z3bfDJv9m18K8o3jC42QHthKlkWoxvxw/view?usp=sharing)
+- [2주차 프로토타입 데모 PPT](https://drive.google.com/file/d/1HZWBXIG0lfVT4z6JR4ar9GbL9rxS1Sup/view)
