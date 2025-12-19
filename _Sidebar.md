@@ -3,7 +3,7 @@
 # 🔍 API 명세서
 
 # 🗺️ 시스템 아키텍처
-- 데이터베이스 스키마 (ERD)
+- [데이터베이스 스키마 (ERD)](https://github.com/boostcampwm2025/web29-boostcamp/wiki/%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85-ERD-%EA%B5%AC%EC%84%B1)
 
 # ☑️ 프로젝트 히스토리
 
