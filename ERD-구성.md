@@ -1,4 +1,4 @@
-# 프로토타입 (V1)
+# V1 (프로토타입)
 <img width="1000" height="443" alt="image" src="https://github.com/user-attachments/assets/5fc16920-a4b6-44bf-b87f-425e566391c5" />
 
 ## 테이블 상세 설명
@@ -100,3 +100,6 @@ problem ← related_problem → problem
 * 문제 간 연관 관계 표현
 * 선수 학습 문제, 유사 문제 등 추천 가능
 
+---
+
+# V2
