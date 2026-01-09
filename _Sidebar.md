@@ -12,6 +12,7 @@
 # 📚 팀 회고
 
 # 📘 보고서
-- [1주차 기획 데모 PPT](https://drive.google.com/file/d/1z3bfDJv9m18K8o3jC42QHthKlkWoxvxw/view?usp=sharing)
-- [2주차 프로토타입 데모 PPT](https://drive.google.com/file/d/1L-Q4C5KP9BE4utqSy2qmft2cXnQ0Py5H/view?usp=sharing)
+- [1주차 데모 PPT (기획 데모)](https://drive.google.com/file/d/1z3bfDJv9m18K8o3jC42QHthKlkWoxvxw/view?usp=sharing)
+- [2주차 데모 PPT (프로토타입 데모)](https://drive.google.com/file/d/1L-Q4C5KP9BE4utqSy2qmft2cXnQ0Py5H/view?usp=sharing)
 - [시니어 리뷰어 피드백](https://github.com/boostcampwm2025/web29-LBD/wiki/%EC%8B%9C%EB%8B%88%EC%96%B4-%EB%A6%AC%EB%B7%B0%EC%96%B4-%ED%94%BC%EB%93%9C%EB%B0%B1)
+- [3주차 데모 PPT](https://drive.google.com/file/d/1pGW6DZBhKtyFeJRJvr4SnsvAPRSYTmL2/view)
