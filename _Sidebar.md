@@ -1,4 +1,6 @@
-# 🏡 메인
+# 🏡 팀 러바두
+
+- [그라운드 룰](https://github.com/boostcampwm2025/web29-LBD/wiki/Ground-Rule)
 
 # 🔍 API 명세서
 
