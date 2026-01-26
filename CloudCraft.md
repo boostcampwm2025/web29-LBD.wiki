@@ -24,7 +24,7 @@
 ## ☁️ 솔루션 및 주요 기능
 
 ### 1. 가상 콘솔 UI 
-<img width="1427" height="815" alt="스크린샷 2026-01-26 오후 9 40 10" src="https://github.com/user-attachments/assets/4a8c5531-eef2-43c7-90c3-3de21b0041a3" />
+<img width="713" height="407" alt="스크린샷 2026-01-26 오후 9 40 10" src="https://github.com/user-attachments/assets/4a8c5531-eef2-43c7-90c3-3de21b0041a3" />
 
 * **실제와 유사한 경험**: AWS의 콘솔에 담긴 내용을 참고하여 현장감 있는 실습 경험을 제공합니다.
 * **학습 중심 설계**: 복잡한 설정은 줄이고 학습에 꼭 필요한 핵심 옵션 위주로 구성하여 학습 곡선을 완화했습니다.
@@ -32,21 +32,21 @@
 
 ### 2. 인프라 구조 시각화
 
-<img width="1279" height="633" alt="스크린샷 2026-01-26 오후 9 41 55" src="https://github.com/user-attachments/assets/b3d83466-d98c-426e-9a99-98bfb9ada825" />
+<img width="640" height="315" alt="스크린샷 2026-01-26 오후 9 41 55" src="https://github.com/user-attachments/assets/b3d83466-d98c-426e-9a99-98bfb9ada825" />
 
 * **실시간 렌더링**: 사용자가 구성한 리소스 설정(VPC, Subnet, Instance 연결 등)을 바탕으로 아키텍처 다이어그램을 그려줍니다.
 * **구조적 이해**: 내가 만든 인프라가 어떤 흐름으로 연결되어 있는지 눈으로 확인하며 구조를 이해할 수 있습니다.
 
 ### 3. 단계별 학습 커리큘럼
 
-<img width="2614" height="1366" alt="image" src="https://github.com/user-attachments/assets/e46ea3cb-633d-434c-9640-223fb18f4ce0" />
+<img width="1307" height="685" alt="image" src="https://github.com/user-attachments/assets/e46ea3cb-633d-434c-9640-223fb18f4ce0" />
 
 * **Unit Problem**: "EC2 인스턴스 생성", "S3 버킷 생성" 등 개별 서비스의 기초 사용법을 익히는 단위 문제
 * **Cookbook Problem**: "React 앱 배포하기", "Private Subnet DB 연동" 등 여러 서비스를 조합하여 완성된 아키텍처를 구축하는 문제집
 
 ### 4. 실시간 검증 및 피드백
 
-<img width="2456" height="1284" alt="image" src="https://github.com/user-attachments/assets/c9fbd8fb-63b8-4129-9b36-45713c77d301" />
+<img width="1228" height="642" alt="image" src="https://github.com/user-attachments/assets/c9fbd8fb-63b8-4129-9b36-45713c77d301" />
 
 
 * **구체적인 가이드**: 단순 성공/실패가 아닌, "보안 그룹 설정에서 SSH 포트가 개방되지 않았습니다"와 같이 구체적인 원인과 피드백을 제공하여 학습을 돕습니다.
