@@ -1,5 +1,5 @@
 # 🏡 팀 러바두
-
+- [팀 소개](https://github.com/boostcampwm2025/web29-LBD/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C)
 - [그라운드 룰](https://github.com/boostcampwm2025/web29-LBD/wiki/Ground-Rule)
 
 # 🔍 API 명세서
