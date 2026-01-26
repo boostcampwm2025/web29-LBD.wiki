@@ -51,7 +51,7 @@
 
 ### 4. 실시간 검증 및 피드백
 
-<img width="1228" height="642" alt="image" src="https://github.com/user-attachments/assets/c9fbd8fb-63b8-4129-9b36-45713c77d301" />
+<img alt="image" src="https://github.com/user-attachments/assets/c9fbd8fb-63b8-4129-9b36-45713c77d301" />
 
 
 * **구체적인 가이드**: 단순 성공/실패가 아닌, "보안 그룹 설정에서 SSH 포트가 개방되지 않았습니다"와 같이 구체적인 원인과 피드백을 제공하여 학습을 돕습니다.
