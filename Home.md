@@ -2,7 +2,9 @@
 
 > **실제 클라우드 계정 없이, 콘솔형 UI에서 직접 설정을 조작하며 클라우드 아키텍처와 동작을 직관적으로 학습할 수 있는 시뮬레이션 플랫폼!** ([사용하러 가기👈🏻](http://cloudcraft.o-r.kr/))
 
-<img width="1486" height="694" alt="image" src="https://github.com/user-attachments/assets/3e29f54c-bbce-4512-a4c1-d9be55d9f68c" />
+<img alt="image" src="https://github.com/user-attachments/assets/3e29f54c-bbce-4512-a4c1-d9be55d9f68c" />
+
+<br/>
 
 ## ☁️ 기획 배경 및 문제 정의 (Pain Point)
 
@@ -22,10 +24,12 @@
 
 **CloudCraft**는 이러한 문제를 해결하기 위해 **안전한 시뮬레이션 환경**을 제공하여, 누구나 부담 없이 시행착오를 겪으며 성장할 수 있도록 돕습니다.
 
+<br/>
+
 ## ☁️ 솔루션 및 주요 기능
 
 ### 1. 가상 콘솔 UI 
-<img width="713" height="407" alt="스크린샷 2026-01-26 오후 9 40 10" src="https://github.com/user-attachments/assets/4a8c5531-eef2-43c7-90c3-3de21b0041a3" />
+<img alt="스크린샷 2026-01-26 오후 9 40 10" src="https://github.com/user-attachments/assets/4a8c5531-eef2-43c7-90c3-3de21b0041a3" />
 
 * **실제와 유사한 경험**: AWS의 콘솔에 담긴 내용을 참고하여 현장감 있는 실습 경험을 제공합니다.
 * **학습 중심 설계**: 복잡한 설정은 줄이고 학습에 꼭 필요한 핵심 옵션 위주로 구성하여 학습 곡선을 완화했습니다.
@@ -33,14 +37,14 @@
 
 ### 2. 인프라 구조 시각화
 
-<img width="640" height="315" alt="스크린샷 2026-01-26 오후 9 41 55" src="https://github.com/user-attachments/assets/b3d83466-d98c-426e-9a99-98bfb9ada825" />
+<img alt="스크린샷 2026-01-26 오후 9 41 55" src="https://github.com/user-attachments/assets/b3d83466-d98c-426e-9a99-98bfb9ada825" />
 
 * **실시간 렌더링**: 사용자가 구성한 리소스 설정(VPC, Subnet, Instance 연결 등)을 바탕으로 아키텍처 다이어그램을 그려줍니다.
 * **구조적 이해**: 내가 만든 인프라가 어떤 흐름으로 연결되어 있는지 눈으로 확인하며 구조를 이해할 수 있습니다.
 
 ### 3. 단계별 학습 커리큘럼
 
-<img width="1307" height="685" alt="image" src="https://github.com/user-attachments/assets/e46ea3cb-633d-434c-9640-223fb18f4ce0" />
+<img alt="image" src="https://github.com/user-attachments/assets/e46ea3cb-633d-434c-9640-223fb18f4ce0" />
 
 * **Unit Problem**: "EC2 인스턴스 생성", "S3 버킷 생성" 등 개별 서비스의 기초 사용법을 익히는 단위 문제
 * **Cookbook Problem**: "React 앱 배포하기", "Private Subnet DB 연동" 등 여러 서비스를 조합하여 완성된 아키텍처를 구축하는 문제집
@@ -52,10 +56,14 @@
 
 * **구체적인 가이드**: 단순 성공/실패가 아닌, "보안 그룹 설정에서 SSH 포트가 개방되지 않았습니다"와 같이 구체적인 원인과 피드백을 제공하여 학습을 돕습니다.
 
+<br/>
+
 ## ☁️ 타겟 사용자
 * **클라우드 입문자**: 이론은 알지만 실제 배포 경험이 없는 학생 및 주니어 개발자
 * **자격증 수험생**: AWS SAA 등 자격증 준비 중 실습 경험이 필요한 분
 * **실험적인 개발자**: 비용 부담 없이 다양한 아키텍처를 빠르게 실험해보고 싶은 분
+
+<br/>
 
 ## ☁️ 학습 흐름
 1. **문제 선택**: 학습 목표에 맞는 문제 선택
