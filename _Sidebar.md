@@ -6,6 +6,7 @@
 
 # 🗺️ 시스템 아키텍처
 - [데이터베이스 스키마 (ERD)](https://github.com/boostcampwm2025/web29-LBD/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%84%A4%EA%B3%84)
+- [인프라 아키텍처](https://github.com/boostcampwm2025/web29-LBD/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 
 # ☑️ 프로젝트 히스토리
 
