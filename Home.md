@@ -2,8 +2,7 @@
 
 > **실제 클라우드 계정 없이, 콘솔형 UI에서 직접 설정을 조작하며 클라우드 아키텍처와 동작을 직관적으로 학습할 수 있는 시뮬레이션 플랫폼!** ([사용하러 가기👈🏻](http://cloudcraft.o-r.kr/))
 
-<img width="1522" height="750" alt="image" src="https://github.com/user-attachments/assets/ed98455e-61a3-4541-861d-0702d11a5efe" />
-
+<img width="1486" height="694" alt="image" src="https://github.com/user-attachments/assets/3e29f54c-bbce-4512-a4c1-d9be55d9f68c" />
 
 ## ☁️ 기획 배경 및 문제 정의 (Pain Point)
 
