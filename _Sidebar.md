@@ -5,7 +5,7 @@
 ## ☁️ 시스템 아키텍처
 - [데이터베이스 스키마 (ERD)](https://github.com/boostcampwm2025/web29-LBD/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%84%A4%EA%B3%84)
 - [인프라 아키텍처](https://github.com/boostcampwm2025/web29-LBD/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
-- API 명세서
+- [API 명세서](https://github.com/boostcampwm2025/web29-LBD/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
 
 ## ☁️ 보고서
 - [1주차 데모 PPT (기획 데모)](https://drive.google.com/file/d/1z3bfDJv9m18K8o3jC42QHthKlkWoxvxw/view?usp=sharing)
